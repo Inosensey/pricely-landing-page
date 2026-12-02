@@ -3,7 +3,6 @@ export const APP_URL = 'https://pricely-kit.vercel.app'
 
 /**
  * The address of THIS landing page. Used for the share preview, sitemap and Google.
- * TODO: replace with your real Vercel address (or your own domain later).
  */
 export const SITE_URL = 'https://pricely-landing.vercel.app'
 
