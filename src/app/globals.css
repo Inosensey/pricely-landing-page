@@ -1,0 +1,57 @@
+@import 'tailwindcss';
+
+/* Same palette as the Pricely app, so the page and the app feel like one thing.
+   accent = things you can CLICK. It is never used as decoration. */
+@theme {
+  --color-page: #0b1010;
+  --color-surface: #101817;
+  --color-card: #151f1e;
+  --color-elevated: #1c2927;
+  --color-line: #293735;
+
+  --color-ink: #f1f5f4;
+  --color-ink-muted: #9baaa5;
+
+  --color-accent: #63c7a8;
+  --color-accent-hover: #45ad8e;
+
+  --font-sans: 'Manrope Variable', ui-sans-serif, system-ui, sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: var(--color-page);
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+  body {
+    background-color: var(--color-page);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+  }
+  a[href],
+  summary,
+  button {
+    cursor: pointer;
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-accent);
+    outline-offset: 3px;
+    border-radius: 6px;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply inline-flex items-center justify-center rounded-lg bg-accent px-5 py-3 font-semibold text-page transition-colors hover:bg-accent-hover;
+  }
+  .btn-secondary {
+    @apply inline-flex items-center justify-center rounded-lg border border-accent px-5 py-3 font-semibold text-accent transition-colors hover:bg-elevated;
+  }
+}
