@@ -62,7 +62,7 @@ export default function Home() {
             <a href="#faq" className="hidden text-ink-muted hover:text-ink sm:inline">
               FAQ
             </a>
-            <a href={APP_URL} className="btn-primary !px-4 !py-2 text-sm">
+            <a href={APP_URL} target="_blank" rel="noopener noreferrer" className="btn-primary px-4! py-2! text-sm">
               Open Pricely
             </a>
           </div>
@@ -83,7 +83,7 @@ export default function Home() {
               profit. Made for small sellers: bakers, resellers, laundry shops, anyone who sells something.
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
-              <a href={APP_URL} className="btn-primary">
+              <a href={APP_URL} target="_blank" rel="noopener noreferrer" className="btn-primary">
                 Open Pricely
               </a>
               <a href="#how" className="btn-secondary">
@@ -248,7 +248,7 @@ export default function Home() {
                   </div>
                 </div>
                 <div className="mt-8">
-                  <a href={APP_URL} className="btn-primary">
+                  <a href={APP_URL} target="_blank" rel="noopener noreferrer" className="btn-primary">
                     Open Pricely
                   </a>
                 </div>
@@ -311,7 +311,7 @@ export default function Home() {
           <div className="mx-auto max-w-3xl px-4 py-16 text-center sm:px-6 md:py-24">
             <h2 className="text-3xl font-extrabold tracking-tight sm:text-5xl">{TAGLINE}</h2>
             <div className="mt-8">
-              <a href={APP_URL} className="btn-primary">
+              <a href={APP_URL} target="_blank" rel="noopener noreferrer" className="btn-primary">
                 Open Pricely
               </a>
             </div>
